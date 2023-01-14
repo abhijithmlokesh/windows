@@ -22,9 +22,9 @@ Enterprise N: DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4
 
 ### Step 3 - Set KMS machine address
 ```bash
-slmgr /skms s8.now.im
+slmgr /skms kms_server
 ```
-Check out the latest server at [KMS servers](https://kms.msguides.com/)
+Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguide.com`.
 
 ### Step 4 - Activate your Windows
 ```bash
@@ -64,9 +64,9 @@ Windows Server 2016 Essentials: JCKRF-N37P4-C2D82-9YXRT-4M63B
 
 ### Step 4 - Set KMS machine address
 ```bash
-slmgr /skms s8.now.im
+slmgr /skms kms_server
 ```
-Check out the latest server at [KMS servers](https://kms.msguides.com/)
+Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguide.com`.
 
 ### Step 5 - Activate your Windows
 ```bash
