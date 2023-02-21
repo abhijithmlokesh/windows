@@ -24,7 +24,7 @@ Enterprise N: DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4
 ```bash
 slmgr /skms kms_server
 ```
-Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguide.com`.
+Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguides.com`.
 
 ### Step 4 - Activate your Windows
 ```bash
