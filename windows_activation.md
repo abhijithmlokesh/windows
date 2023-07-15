@@ -66,7 +66,7 @@ Windows Server 2016 Essentials: JCKRF-N37P4-C2D82-9YXRT-4M63B
 ```bash
 slmgr /skms kms_server
 ```
-Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguide.com`.
+Replace `kms_server` with the real KMS server address (by online search). For now, the working KMS server is `kms9.msguides.com`.
 
 ### Step 5 - Activate your Windows
 ```bash
